@@ -1,14 +1,20 @@
-# Lab 1 – Initial Repository
+# DevOps Task Manager API
 
-This is the starter repository for the DevOps course.
+This project is part of the DevOps course labs.
 
-## Includes:
-- Basic Node.js Express API
+## Features
+- Node.js Express API
 - Tasks endpoint
-- Starter project for Git initialization practice
-- To run:
-```
-cd api
+- Jest testing
+- GitHub Actions CI pipeline
+
+## Continuous Integration (CI)
+The project uses GitHub Actions to:
+- Install dependencies
+- Run automated tests
+- Validate Pull Requests before merging
+
+## Run locally
+```bash
 npm install
 npm start
-```
